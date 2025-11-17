@@ -196,11 +196,18 @@
 						
   
   <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css'>
- <style> 
+ <style>
 .modal-content {
-
-    width: 1220px !important;
+    max-width: 1220px;
+    width: 90%;
+    margin: 0 auto;
     right: 50% !important;
+}
+@media (max-width: 1250px) {
+    .modal-content { width: 95%; }
+}
+@media (max-width: 768px) {
+    .modal-content { width: 98%; }
 }
 .close {
     font-size: 40px !important;
@@ -222,7 +229,7 @@
 <div class="topmargin center">
 <svg version="1.1" id="Livello_1" xmlns:x="&ns_extend;" xmlns:i="&ns_ai;" xmlns:graph="&ns_graphs;"
 	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 1919.95 1786"
-	 enable-background="new 0 0 1919.95 1786" xml:space="preserve" style="width: 5%;>
+	 enable-background="new 0 0 1919.95 1786" xml:space="preserve" style="width: 5%;">
 <metadata>
 	<sfw  xmlns="&ns_sfw;">
 		<slices></slices>
@@ -279,7 +286,7 @@
             </div>
             <div class="modal-body">
                 
-                  <iframe src="https://onedrive.live.com/embed?cid=039D7CBC041A585B&amp;resid=39D7CBC041A585B%21114&amp;authkey=AJo-uS92IqvJVYc&amp;em=2&amp;wdAr=1.7777777777777777" width="1186px" height="691px" frameborder="0"frameborder="0" sandbox="allow-same-origin allow-scripts allow-popups allow-forms allow-top-navigation" allowtransparency="true"></iframe>
+                  <iframe src="https://onedrive.live.com/embed?cid=039D7CBC041A585B&amp;resid=39D7CBC041A585B%21114&amp;authkey=AJo-uS92IqvJVYc&amp;em=2&amp;wdAr=1.7777777777777777" width="1186px" height="691px" style="border: none;" sandbox="allow-same-origin allow-scripts" allowtransparency="true"></iframe>
             </div>
         </div>
         <!-- /.modal-content -->
@@ -506,7 +513,8 @@ $('body').on('hidden.bs.modal', '.modal', function () {
 	============================================= -->
 	<script src="js/jquery.js"></script>
 	<script src="js/plugins.min.js"></script>
-	<script src="https://maps.google.com/maps/api/js?key=YOUR-API-KEY"></script>
+	<!-- Google Maps API removed - was unconfigured with placeholder key -->
+	<!-- <script src="https://maps.google.com/maps/api/js?key=YOUR-API-KEY"></script> -->
 
 	<!-- Footer Scripts
 	============================================= -->

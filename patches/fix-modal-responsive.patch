@@ -1,0 +1,20 @@
+--- a/index.html
++++ b/index.html
+@@ -198,9 +198,15 @@
+  <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.4/css/bootstrap.min.css'>
+  <style>
+ .modal-content {
+-
+-    width: 1220px !important;
++    max-width: 1220px;
++    width: 90%;
++    margin: 0 auto;
+     right: 50% !important;
+ }
++@media (max-width: 1250px) {
++    .modal-content { width: 95%; }
++}
++
+ .close {
+     font-size: 40px !important;
+     filter: alpha(opacity=50) !important;

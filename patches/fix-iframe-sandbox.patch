@@ -1,0 +1,11 @@
+--- a/index.html
++++ b/index.html
+@@ -279,7 +279,7 @@
+             </div>
+             <div class="modal-body">
+
+-                  <iframe src="https://onedrive.live.com/embed?cid=039D7CBC041A585B&amp;resid=39D7CBC041A585B%21114&amp;authkey=AJo-uS92IqvJVYc&amp;em=2&amp;wdAr=1.7777777777777777" width="1186px" height="691px" frameborder="0"frameborder="0" sandbox="allow-same-origin allow-scripts allow-popups allow-forms allow-top-navigation" allowtransparency="true"></iframe>
++                  <iframe src="https://onedrive.live.com/embed?cid=039D7CBC041A585B&amp;resid=39D7CBC041A585B%21114&amp;authkey=AJo-uS92IqvJVYc&amp;em=2&amp;wdAr=1.7777777777777777" width="1186px" height="691px" frameborder="0" sandbox="allow-same-origin allow-scripts" allowtransparency="true"></iframe>
+             </div>
+         </div>
+         <!-- /.modal-content -->
